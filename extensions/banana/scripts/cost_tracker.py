@@ -64,7 +64,8 @@ def _lock(handle, exclusive):
         # msvcrt has no shared mode, so readers take an exclusive lock too.
         # LK_LOCK retries 10 times at 1s intervals, then raises OSError.
         # Under high multi-process concurrency on Windows, retry on EDEADLK/EACCES.
-        import errno, time
+        import errno
+        import time
         for attempt in range(50):
             try:
                 handle.seek(0)

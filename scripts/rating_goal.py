@@ -93,11 +93,11 @@ def format_markdown_table(data: Dict[str, Any]) -> str:
     count = data["review_count"]
 
     lines = [
-        f"### Google Reviews Rating Goal Plan",
-        f"",
+        "### Google Reviews Rating Goal Plan",
+        "",
         f"- **Current Average:** {curr:.2f}* (Google displays **{disp:.1f}***)",
         f"- **Current Reviews:** {count:,}",
-        f"",
+        "",
     ]
 
     if data["is_max_rating"]:

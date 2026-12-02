@@ -7,7 +7,7 @@ _SCRIPTS = Path(__file__).resolve().parents[1] / "scripts"
 if str(_SCRIPTS) not in sys.path:
     sys.path.insert(0, str(_SCRIPTS))
 
-import shopify_lint as sl
+import shopify_lint as sl  # noqa: E402
 
 
 def test_clean_storefront_scores_high() -> None:

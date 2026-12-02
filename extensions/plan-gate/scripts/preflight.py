@@ -7,6 +7,7 @@ import shutil
 import sys
 from pathlib import Path
 
+
 def say(k: str, v: str) -> None:
     print(f"{k:<22} {v}")
 

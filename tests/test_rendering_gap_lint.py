@@ -7,7 +7,7 @@ _SCRIPTS = Path(__file__).resolve().parents[1] / "scripts"
 if str(_SCRIPTS) not in sys.path:
     sys.path.insert(0, str(_SCRIPTS))
 
-import rendering_gap_lint as rgl
+import rendering_gap_lint as rgl  # noqa: E402
 
 
 def test_identical_raw_and_rendered_passes() -> None:

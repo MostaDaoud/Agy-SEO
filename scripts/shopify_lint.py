@@ -32,13 +32,13 @@ import json
 import os
 import re
 import sys
-from typing import Any, Dict, List
+from typing import Any, Dict
 
 _SCRIPTS_DIR = os.path.dirname(os.path.abspath(__file__))
 if _SCRIPTS_DIR not in sys.path:
     sys.path.insert(0, _SCRIPTS_DIR)
 
-from url_safety import URLSafetyError, decode_response_text, safe_requests_get
+from url_safety import URLSafetyError, decode_response_text, safe_requests_get  # noqa: E402
 
 
 def audit_shopify_html(html: str, url: str = "") -> Dict[str, Any]:

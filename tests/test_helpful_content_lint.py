@@ -7,7 +7,7 @@ _SCRIPTS = Path(__file__).resolve().parents[1] / "scripts"
 if str(_SCRIPTS) not in sys.path:
     sys.path.insert(0, str(_SCRIPTS))
 
-import helpful_content_lint as hcl
+import helpful_content_lint as hcl  # noqa: E402
 
 
 def test_clean_expert_content_scores_high() -> None:

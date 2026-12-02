@@ -7,7 +7,7 @@ _SCRIPTS = Path(__file__).resolve().parents[1] / "scripts"
 if str(_SCRIPTS) not in sys.path:
     sys.path.insert(0, str(_SCRIPTS))
 
-import semantic_triples_lint as stl
+import semantic_triples_lint as stl  # noqa: E402
 
 
 def test_semantic_triples_and_definition_anchors_detected() -> None:
@@ -18,13 +18,13 @@ def test_semantic_triples_and_definition_anchors_detected() -> None:
         <h2>PostgreSQL pgvector Architecture</h2>
         <p>pgvector is an open-source extension that provides vector similarity search inside PostgreSQL.</p>
         <p>Acme Corp integrates with pgvector and delivers sub-10ms nearest neighbor search.</p>
-        
+
         <h2>Benchmark Study and Performance Test</h2>
         <p>Our benchmark study conducted a stress test evaluating 1,000,000 embeddings.</p>
-        
+
         <h2>Pricing Breakdown and Cost Model</h2>
         <p>Pricing starts at $49 per user with a transparent monthly plan.</p>
-        
+
         <h2>Limitations and Edge Cases</h2>
         <p>When not to use this system: memory limitations occur beyond 50M vectors.</p>
     </body>

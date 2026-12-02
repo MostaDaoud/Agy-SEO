@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "scripts" / "rating_goal.py"
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from rating_goal import calculate_rating_goals
+from rating_goal import calculate_rating_goals  # noqa: E402
 
 
 def test_known_calculation_milestones():
