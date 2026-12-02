@@ -39,14 +39,14 @@ It checks everything a good SEO consultant would:
 - **AI search (GEO).** How likely Google AI Overviews, AI Mode, ChatGPT, Perplexity and Gemini are to cite your pages.
 - **Local and e-commerce SEO.** Google Business Profile, reviews, map pack, product pages and international sites.
 
-Agy-SEO is built from 29 sub-skills and 20 specialist agents, and up to 17 agents work on your site at the same time. Every recommendation explains why it matters and how you will know it worked.
+Agy-SEO is built from 29 sub-skills and 20 specialist agents, and up to 18 agents work on your site at the same time. Every recommendation explains why it matters and how you will know it worked.
 
 ## What this fork adds
 
 - **Multi-harness instructions.** `AGENTS.md` covers OpenCode, Codex, Cursor, Gemini CLI, Antigravity and other agent harnesses.
 - **Plan gate.** A read-only planning step before execution, in `extensions/plan-gate/`.
 - **Local playbooks.** B2B and dark-SEO material merged into the upstream skill set.
-- **Security hardening.** The fork tracks upstream releases (v2.6.2) and adds local hardening and custom linters on top.
+- **Security hardening.** The fork tracks upstream releases (v2.7.1) and adds local hardening and custom linters on top.
 
 The 29-skill, 20-agent audit engine is upstream work by Agrici Daniel and contributors. See [Credits](#credits).
 
@@ -167,7 +167,7 @@ These results come from the original Claude SEO project, not from this fork. The
 ## How an audit works
 
 1. **It learns your site.** Agy-SEO detects the type of business (SaaS, local, e-commerce, publisher or agency) and adjusts its checks.
-2. **The team fans out.** Up to 17 specialist agents audit the site in parallel: technical, content, schema, speed, AI search and more.
+2. **The team fans out.** Up to 18 specialist agents audit the site in parallel: technical, content, schema, speed, AI search and more.
 3. **You get a plan, not a pile of warnings.** Findings are scored and sorted into a prioritized action plan. Each recommendation says what it is based on, what it depends on and how you will know it worked.
 
 Reports are saved as Markdown, and `/seo google report` turns them into a polished PDF.
