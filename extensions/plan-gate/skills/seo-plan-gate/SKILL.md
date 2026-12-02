@@ -12,7 +12,7 @@ argument-hint: "<task> | claude | codex | preflight | audit"
 license: MIT
 metadata:
   author: AgriciDaniel
-  version: "2.5.0"
+  version: "2.7.1"
   category: seo
 ---
 

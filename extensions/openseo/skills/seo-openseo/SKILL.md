@@ -13,7 +13,7 @@ license: MIT
 compatibility: "Requires OpenSEO MCP server (https://app.openseo.so/mcp)"
 metadata:
   author: MostafaDaoud
-  version: "2.5.0"
+  version: "2.7.1"
   category: seo
 ---
 
