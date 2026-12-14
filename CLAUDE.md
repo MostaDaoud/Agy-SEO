@@ -4,8 +4,8 @@
 
 This repository contains **Claude SEO**, a Tier 4 Claude Code skill for comprehensive
 SEO analysis across all industries. It follows the Agent Skills open standard and the
-3-layer architecture (directive, orchestration, execution). 29 sub-skills (22 core +
-1 orchestrator + 1 framework integration + 5 extension mirrors), 20 sub-agents (16 core +
+3-layer architecture (directive, orchestration, execution). 31 sub-skills (24 core +
+1 orchestrator + 1 framework integration + 5 extension mirrors), 21 sub-agents (17 core +
 1 framework integration + 3 extension mirrors), and an extensible reference
 system cover technical SEO, content quality,
 schema markup, image optimization, sitemap architecture, AI search optimization,
@@ -24,7 +24,7 @@ claude-seo/
   .claude-plugin/
     plugin.json                    # Plugin manifest (v2.7.1)
     marketplace.json               # Marketplace catalog for distribution
-  skills/                            # 29 sub-skills (auto-discovered)
+  skills/                            # 31 sub-skills (auto-discovered)
     seo/                           # Main orchestrator skill
       SKILL.md                     # Entry point, routing table, core rules
       references/                  # On-demand knowledge files (17 files)
@@ -71,7 +71,12 @@ claude-seo/
     seo-bing/SKILL.md           # Bing Webmaster Tools and IndexNow (extension mirror)
     seo-shopify/SKILL.md        # Shopify Crawler Access signed crawl (extension mirror)
     seo-posthog/SKILL.md        # PostHog analytics via MCP (extension mirror)
-  agents/                          # 20 subagents (auto-discovered)
+    seo-ai-ready/SKILL.md       # Local Hostinger AI Visibility + IsItAgentReady dual audit
+    seo-gov/                    # Government & ASPX/SharePoint portal audit engine
+      SKILL.md
+      references/               # ASPX/SharePoint checklist & indexation leak patterns
+      scripts/                  # Gov crawl, browser click audit, Sheets/Docs exporters
+  agents/                          # 21 subagents (auto-discovered)
     seo-technical.md             # Crawlability, indexability, security
     seo-content.md               # E-E-A-T, readability, thin content
     seo-schema.md                # Structured data validation
@@ -92,9 +97,10 @@ claude-seo/
     seo-drift.md                 # SEO drift monitoring
     seo-ecommerce.md             # E-commerce SEO analysis
     seo-flow.md                  # FLOW framework integration
+    seo-gov.md                   # Government & ASPX/SharePoint SEO specialist
   hooks/                           # Quality gate hooks
     hooks.json                   # PreToolUse guard (pretool-guard.py) and PostToolUse schema validation (validate-schema.py)
-  scripts/                         # 76 Python execution scripts
+  scripts/                         # 77 Python execution scripts
     google_auth.py               # Credential management (OAuth, SA, API key, 4-tier detection)
     google_properties.py         # Picks the GSC/GA4 property for the audited domain, fails closed on a mismatch
     profile_paths.py             # Credential directory (CLAUDE_SEO_PROFILE_DIR, default ~/.config/claude-seo)
@@ -171,6 +177,7 @@ claude-seo/
     shopify_lint.py              # Patryk Wawok 14 critical Shopify technical traps linter
     rendering_gap_lint.py        # Raw HTML vs Rendered DOM discrepancy detector
     webmcp_lint.py               # WebMCP declarative forms and action schema auditor
+    ai_agent_audit.py            # Local Hostinger AI Visibility + Cloudflare IsItAgentReady dual audit
   schema/                          # Schema.org JSON-LD templates
   extensions/                      # 11 optional add-ons (5 MCP, 6 non-MCP)
     dataforseo/                  # DataForSEO MCP install scripts
@@ -202,6 +209,8 @@ claude-seo/
 | `/seo images <url>` | Image optimization |
 | `/seo geo <url>` | AI search optimization (GEO) |
 | `/seo agentic <url>` | Agent readiness (Lighthouse Agentic Browsing, AI agent access, WebMCP) |
+| `/seo ai-ready <url>` | Local Hostinger AI Visibility (100 pts) + Cloudflare IsItAgentReady (Level 1-5) audit |
+| `/seo gov <url>` | Government & ASPX/SharePoint portal audit, click-through QA, `site:` leak audit |
 | `/seo local <url>` | Local SEO (GBP, citations, reviews) |
 | `/seo maps [command]` | Maps intelligence (geo-grid, GBP audit, competitors) |
 | `/seo backlinks <url>` | Backlink profile analysis |

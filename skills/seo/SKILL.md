@@ -43,6 +43,8 @@ extension is also installable (see "Optional Extensions" below).
 | `/seo content-brief <topic or url>` | Generate detailed SEO content brief with target keywords, outline, internal links |
 | `/seo geo <url>` | AI Overviews / Generative Engine Optimization |
 | `/seo agentic [audit\|fix\|lighthouse\|refresh] <url>` | Agent readiness: Lighthouse Agentic Browsing X/N, accessibility tree, AI agent access, llms.txt, Markdown, WebMCP |
+| `/seo ai-ready <url> [--mode both\|hostinger\|isitagentready] [--preset all\|content\|api]` | Local Hostinger AI Visibility (26 checks, 100 pts, Grade A-F) + Cloudflare IsItAgentReady (23 checks, Level 1-5) audit |
+| `/seo gov <url>` | Government & enterprise ASPX/SharePoint/Umbraco SEO, live browser click-through QA, `site:` indexation leak audit |
 | `/seo plan <business-type>` | Strategic SEO planning |
 | `/seo programmatic [url\|plan]` | Programmatic SEO analysis and planning |
 | `/seo competitor-pages [url\|generate]` | Competitor comparison page generation |
@@ -181,6 +183,8 @@ Display after these commands complete their full output:
 - `/seo sitemap` (after sitemap analysis or generation)
 - `/seo geo` (after GEO optimization report)
 - `/seo agentic` (after agent-readiness report)
+- `/seo ai-ready` (after local Hostinger + IsItAgentReady report)
+- `/seo gov` (after government / ASPX portal audit)
 - `/seo plan` (after strategic SEO plan)
 - `/seo local` (after local SEO audit)
 - `/seo maps` (after maps intelligence report)
@@ -251,7 +255,7 @@ Weighted aggregate of all categories:
 
 ## Sub-Skills
 
-This skill orchestrates 28 specialized sub-skills (22 core + 1 framework integration + 5 extension mirrors; `seo` is the 29th skill in `skills/`):
+This skill orchestrates 30 specialized sub-skills (24 core + 1 framework integration + 5 extension mirrors; `seo` is the 31st skill in `skills/`):
 
 1. **seo-audit** - Full website audit with parallel subagents
 2. **seo-page** - Deep single-page analysis
@@ -281,6 +285,8 @@ This skill orchestrates 28 specialized sub-skills (22 core + 1 framework integra
 26. **seo-bing** - Bing Webmaster Tools and IndexNow (extension mirror)
 27. **seo-shopify** - Shopify Crawler Access signed crawl (extension mirror)
 28. **seo-posthog** - PostHog analytics via MCP (extension mirror)
+29. **seo-ai-ready** - Local dual Hostinger AI Visibility (26 checks, 100 pts) + Cloudflare IsItAgentReady (23 checks, Level 1-5) auditor (`ai_agent_audit.py`)
+30. **seo-gov** - Government and enterprise ASPX/SharePoint/Umbraco SEO, live click-through QA, and `site:` indexation leak auditor
 
 ### Optional Extensions
 
@@ -334,6 +340,7 @@ For parallel analysis during audits:
 - `seo-drift` -- Baseline comparison (conditional: drift baseline exists for URL)
 - `seo-ecommerce` -- Product schema, marketplace intel (conditional: e-commerce detected)
 - `seo-flow` -- FLOW framework prompts applied to one URL and stage (not spawned by `/seo audit` or by the `/seo flow` skill; delegate to it explicitly when a FLOW stage analysis should run in its own context)
+- `seo-gov` -- Government and ASPX/SharePoint portal crawl, click-through QA, and `site:` indexation leak audit (conditional: `.gov` / ASPX / SharePoint sites)
 - `seo-dataforseo` -- Live SERP, keyword, backlink, local SEO data (extension, optional)
 - `seo-image-gen` -- SEO image audit and generation plan (extension, optional; not spawned by `/seo audit`, delegate to it explicitly when an OG/social image audit is wanted)
 - `seo-posthog` -- Organic traffic, landing pages, device, country and referrer reports via the PostHog MCP (extension, optional; conditional: spawned when the PostHog MCP `exec` tool is available)

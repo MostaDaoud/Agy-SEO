@@ -1,7 +1,7 @@
 <!--
   Agy-SEO: an SEO and GEO audit suite for Claude Code, OpenCode and Codex.
   Maintained by Mostafa Daoud. Forked from Claude SEO by Agrici Daniel (MIT).
-  29 sub-skills and 20 specialist agents for technical SEO, content, schema,
+  31 sub-skills and 21 specialist agents for technical SEO, content, schema,
   AI search (GEO), local, e-commerce and international SEO.
 -->
 
@@ -39,7 +39,7 @@ It checks everything a good SEO consultant would:
 - **AI search (GEO).** How likely Google AI Overviews, AI Mode, ChatGPT, Perplexity and Gemini are to cite your pages.
 - **Local and e-commerce SEO.** Google Business Profile, reviews, map pack, product pages and international sites.
 
-Agy-SEO is built from 29 sub-skills and 20 specialist agents, and up to 18 agents work on your site at the same time. Every recommendation explains why it matters and how you will know it worked.
+Agy-SEO is built from 31 sub-skills and 21 specialist agents, and up to 18 agents work on your site at the same time. Every recommendation explains why it matters and how you will know it worked.
 
 ## What this fork adds
 
@@ -48,7 +48,7 @@ Agy-SEO is built from 29 sub-skills and 20 specialist agents, and up to 18 agent
 - **Local playbooks.** B2B and dark-SEO material merged into the upstream skill set.
 - **Security hardening.** The fork tracks upstream releases (v2.7.1) and adds local hardening and custom linters on top.
 
-The 29-skill, 20-agent audit engine is upstream work by Agrici Daniel and contributors. See [Credits](#credits).
+The core 29-skill, 20-agent audit engine is upstream work by Agrici Daniel and contributors, extended in this fork to 31 sub-skills and 21 agents (adding `seo-ai-ready` and `seo-gov`). See [Credits](#credits).
 
 ## See it in action
 

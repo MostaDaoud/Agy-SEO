@@ -199,6 +199,28 @@ Agent readiness: how well AI agents that browse and act for people can read and 
 - llms.txt, Markdown delivery (`Accept: text/markdown`, `.md` alternates), ai-catalog.json, `/.well-known` files
 - WebMCP tools and form annotations, labelled as a W3C Community Group draft
 
+---
+
+### `/seo ai-ready <url> [--mode both|hostinger|isitagentready] [--preset all|content|api]`
+
+Local, deterministic, SSRF-safe implementation of both Hostinger AI Visibility Checker (26 checks, 100 pts, Grade A-F) and Cloudflare IsItAgentReady (23 checks, Level 1-5).
+
+**Example:**
+```
+/seo ai-ready https://example.com --prompts
+```
+
+---
+
+### `/seo gov <url>`
+
+Government and enterprise ASP.NET WebForms / SharePoint / Umbraco (`.aspx`) SEO audit, header-to-footer live browser click-through QA, `site:` indexation leak audit, and Google Sheets/Docs export.
+
+**Example:**
+```
+/seo gov https://example.gov/
+```
+
 `fix` drafts robots.txt Content-Signal lines, llms.txt, ai-catalog.json and WebMCP scaffolds for review; nothing is deployed.
 
 ---
