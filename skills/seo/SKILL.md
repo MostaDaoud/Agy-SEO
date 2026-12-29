@@ -255,7 +255,7 @@ Weighted aggregate of all categories:
 
 ## Sub-Skills
 
-This skill orchestrates 30 specialized sub-skills (24 core + 1 framework integration + 5 extension mirrors; `seo` is the 31st skill in `skills/`):
+This skill orchestrates 33 specialized sub-skills (27 core + 1 framework integration + 5 extension mirrors; `seo` is the 34th skill in `skills/`):
 
 1. **seo-audit** - Full website audit with parallel subagents
 2. **seo-page** - Deep single-page analysis
@@ -287,6 +287,9 @@ This skill orchestrates 30 specialized sub-skills (24 core + 1 framework integra
 28. **seo-posthog** - PostHog analytics via MCP (extension mirror)
 29. **seo-ai-ready** - Local dual Hostinger AI Visibility (26 checks, 100 pts) + Cloudflare IsItAgentReady (23 checks, Level 1-5) auditor (`ai_agent_audit.py`)
 30. **seo-gov** - Government and enterprise ASPX/SharePoint/Umbraco SEO, live click-through QA, and `site:` indexation leak auditor
+31. **seo-performance** - Performance specialist for CWV (LCP/INP/CLS) and Lighthouse signals
+32. **seo-visual** - Visual specialist for desktop/mobile screenshots and above-the-fold QA
+33. **seo-bridge** - Additive bridge between claude-blog content workflows and claude-seo audits
 
 ### Optional Extensions
 
